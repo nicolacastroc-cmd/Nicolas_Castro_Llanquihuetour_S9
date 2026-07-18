@@ -1,0 +1,3 @@
+12345678-9;Juan Perez;juan@email.com;Puerto Varas;Los Lagos;Cliente;Premium
+11056111-1;Maria Gonzalez;maria@email.com;Puerto Montt;Los Lagos;Empleado;Guia Turistico
+25945622-2;Carlos Soto;carlos@email.com;Frutillar;Los Lagos;Cliente;Frecuente

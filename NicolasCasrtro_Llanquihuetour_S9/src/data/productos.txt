@@ -1,0 +1,3 @@
+T001;Tour Astronomico Volcan Osorno;45000.0
+T002;Navegacion Lago Todos los Santos;35000.0
+T003;Rafting en el Rio Petrohue;60000.0
